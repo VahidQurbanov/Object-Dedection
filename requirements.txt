@@ -1,0 +1,10 @@
+opencv-python
+ultralytics
+numpy==1.23.5
+scikit-learn
+onnxruntime
+insightface
+pymilvus
+torch==2.11.0
+setuptools==81.0.0
+lap>=0.5.12
